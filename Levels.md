@@ -22,3 +22,7 @@ Format: Name:Difficulty
 - The Crystal:7.4
 - Above The Space:5.8
 - Below The Water:15.8
+
+# Chapter 3 : Reality or Dream
+- Winter of Doubt:4.2
+- The Beach Dance Remix:3.9
