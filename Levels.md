@@ -11,7 +11,7 @@ Format: Name:Difficulty
 - Dancing Ball Desert:4.7
 - E-Labyrinth:12.2
 - The West:4.1
-- Storm of Anger:15.9
+- Storm of Anger:15.5
 
 # Chapter 2 : Hallucination
 - The Desert Dubstep Remix:8.6
@@ -20,3 +20,5 @@ Format: Name:Difficulty
 - The Maze:8.4
 - Head In The Clouds:9.3
 - The Crystal:7.4
+- Above The Space:5.8
+- Below The Water:15.8
