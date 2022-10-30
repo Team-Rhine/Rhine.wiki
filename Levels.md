@@ -28,3 +28,5 @@ Format: Name:Difficulty
 - The Beach Dance Remix:3.9
 - The Sailor's Tale:10.9
 - The Mountains:7.6
+- The Abyss of Secrets:8.8
+- The Legend of Assassin:12.1
