@@ -30,3 +30,5 @@ Format: Name:Difficulty
 - The Mountains:7.6
 - The Abyss of Secrets:8.8
 - The Legend of Assassin:12.1
+- Sand Paradise:9.4
+- The Spring:2.2
