@@ -26,3 +26,5 @@ Format: Name:Difficulty
 # Chapter 3 : Reality or Dream
 - Winter of Doubt:4.2
 - The Beach Dance Remix:3.9
+- The Sailor's Tale:10.9
+- The Mountains:7.6
