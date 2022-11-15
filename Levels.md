@@ -27,3 +27,6 @@ Format: Name:Difficulty
 - The Legend of Assassin:12.1
 - Sand Paradise:9.4
 - The Spring:2.2
+- Home:5.9
+- The Deep Forest:12.8
+- Jazz:11.4
