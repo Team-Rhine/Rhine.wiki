@@ -8,7 +8,7 @@ Format: Name:Difficulty
 - The Tales of Dragonia:12.8
 - Prelude:2.3
 - Dancing Ball Desert:4.7
-- E-Labyrinth:12.2
+- E-Labyrinth:15.3 (Legacy:12.2)
 - The West:4.1
 - Storm of Anger:15.5
 - The Desert Dubstep Remix:8.6
@@ -29,4 +29,4 @@ Format: Name:Difficulty
 - The Spring:2.2
 - Home:5.9
 - The Deep Forest:12.8
-- Jazz:11.4
+- Jazz:11.1 (Legacy:11.4)
